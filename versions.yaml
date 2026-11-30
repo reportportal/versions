@@ -5,6 +5,6 @@ docker:
   api: develop-732
   jobs: EPMRPP-122125-new-job-135
   jobsbill: develop-116
-  ui: develop-1612
+  ui: develop-1619
   analyzer: rc-6.0.0-184
   metricsgatherer: 5.13.0
