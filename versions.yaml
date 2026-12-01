@@ -1,10 +1,7 @@
 docker:
-  migrations: rc-6.0.0-59
-  authorization: 5.15.2
-  index: 5.15.2
-  api: rc-6.0.0-215
-  jobs: rc-6.0.0-42
+  migrations: 6.0.0
+  api: 6.0.0
+  jobs: 6.0.0
   jobsbill: rc-6-0-0-119
-  ui: rc-6.0.0-186
-  analyzer: rc-6.0.0-184
-  metricsgatherer: 5.13.0
+  ui: 6.0.0
+  analyzer: 6.0.0
