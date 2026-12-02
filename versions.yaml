@@ -4,7 +4,7 @@ docker:
   index: 5.15.0
   api: develop-751
   jobs: develop-60
-  jobsbill: develop-116
+  jobsbill: 6.0.0
   ui: develop-1629
   analyzer: rc-6.0.0-184
   metricsgatherer: 5.13.0
