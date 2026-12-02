@@ -1,10 +1,7 @@
 docker:
   migrations: develop-134
-  authorization: develop-104
-  index: 5.15.0
   api: develop-751
   jobs: develop-60
   jobsbill: 6.0.0
   ui: develop-1629
   analyzer: rc-6.0.0-184
-  metricsgatherer: 5.13.0
