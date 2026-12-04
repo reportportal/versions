@@ -1,6 +1,6 @@
 docker:
   migrations: 5.15.6
-  authorization: 5.15.3
+  authorization: 5.15.4
   index: 5.15.2
   api: 5.15.7
   jobs: 5.15.4
