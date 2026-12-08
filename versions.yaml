@@ -2,6 +2,6 @@ docker:
   migrations: develop-138
   api: develop-768
   jobs: develop-60
-  jobsbill: 6.0.0
+  jobsbill: develop-128
   ui: develop-1661
   analyzer: rc-6.0.0-184
