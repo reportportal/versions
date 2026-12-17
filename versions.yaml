@@ -1,11 +1,8 @@
 docker:
   # migrations: develop-120
   migrations: feature-pipelines-360
-  authorization: develop-104
-  index: develop-37
   api: feature-mobitru-3304
-  jobs: develop-51
-  jobsbill: develop-47
+  jobs: develop-61
+  jobsbill: develop-130
   ui: bootcamp-prototype-4511
-  analyzer: rc-5.15.5-146
-  metricsgatherer: 5.13.0
+  analyzer: rc-6.0.0-184
