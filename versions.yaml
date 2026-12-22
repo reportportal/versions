@@ -3,5 +3,5 @@ docker:
   api: EPMRPP-120613-POC-3335
   jobs: develop-61
   jobsbill: develop-130
-  ui: develop-1756
+  ui: develop-1758
   analyzer: rc-6.0.0-184
