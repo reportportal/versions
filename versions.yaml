@@ -2,9 +2,9 @@ docker:
   migrations: 5.15.6
   authorization: 5.15.4
   index: 5.15.2
-  api: 5.15.7
+  api: 5.15.8
   jobs: 5.15.4
   jobsbill: null
   ui: 5.15.7
-  analyzer: 5.15.6
+  analyzer: 5.15.8
   metricsgatherer: 5.13.0
