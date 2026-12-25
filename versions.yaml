@@ -3,5 +3,5 @@ docker:
   api: develop-837
   jobs: develop-61
   jobsbill: develop-130
-  ui: develop-1810
+  ui: develop-1818
   analyzer: rc-6.0.0-184
