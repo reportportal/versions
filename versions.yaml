@@ -5,6 +5,6 @@ docker:
   api: EPMRPP-435
   jobs: SNAPSHOT-33
   jobsbill: RC-81
-  ui: SNAPSHOT-197
+  ui: EPMRPP-116689-4953
   analyzer: SNAPSHOT-1357
   metricsgatherer: 1.1.19
